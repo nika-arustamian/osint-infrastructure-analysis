@@ -59,21 +59,18 @@ It is probable that internal systems (such as databases and administrative compo
 ## Screenshots
 
 ### Shodan IP Analysis
-![Shodan](<img width="1662" height="785" alt="shodan-ip-analysis" src="https://github.com/user-attachments/assets/af4f85bc-6647-429c-81ec-a0dc6c2dcda7" />
-)
+<img width="1662" height="785" alt="shodan-ip-analysis" src="https://github.com/user-attachments/assets/80353f52-7fa1-4ae3-a2d4-cf754573648d" />
 
 ### DNS Records
-![DNS](<img width="1638" height="862" alt="dns-records" src="https://github.com/user-attachments/assets/f425946c-b003-41fd-8ce1-9b36a7350b16" />
-)
+<img width="1638" height="862" alt="dns-records" src="https://github.com/user-attachments/assets/2989b919-7f71-45c3-88fe-717283ddd93f" />
+
 
 ### Infrastructure Table
-![Table](<img width="1613" height="888" alt="infrastructure-table" src="https://github.com/user-attachments/assets/7dc762d0-f4f2-4818-a904-76d5819c058f" />
-)
+<img width="1613" height="888" alt="infrastructure-table" src="https://github.com/user-attachments/assets/13d70c18-058b-40d1-bd5e-0a7304efcb9e" />
 
 ---
 
-## 📚 What I Learned
-
+## What I Learned
 - How to perform OSINT-based infrastructure analysis
 - How to interpret Shodan data and DNS records
 - How to identify potential risks in web technologies
